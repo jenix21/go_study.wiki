@@ -1,0 +1,1 @@
+[가장 빨리 만나는 Go](http://pyrasis.com/private/2015/06/01/publish-go-for-the-really-impatient-book)
